@@ -1,0 +1,6 @@
+sample_upload/
+.DS_Store
+.snowflake/
+__pycache__/
+*.pyc
+.env
